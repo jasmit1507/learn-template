@@ -14,4 +14,4 @@ jobs:
       - name: Say hello
         run: echo "Running FINIIT shared CI for ${{ inputs.project-name }}"
       - name: Version
-        run: echo "Shared CI version 1"
+        run: echo "Shared CI version 2"
